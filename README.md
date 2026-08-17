@@ -1,4 +1,14 @@
+💫 Hi 👋, I'm Shivansh Singh
+A passionate Engineer in Progress from India
 
+Email Me 👉 ✉️ shivanshsingh@gmail.com For Collaboration/Project or Anything Else. 😊😊
+
+🔭 I’m currently working on: UNIVERSAL AI MEMORY
+🌱 I’m currently learning: MySQL
+👯 I’m looking to collaborate on Future projects
+💬 Ask me about: Collaboration,
+📫 How to reach me: shivanshsingh@gmail.com
+⚡ Fun fact:  I name my bugs so I feel less lonely when they refuse to leave my codebase.
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/its_shivansh_001___) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ shivansh-singh-97a193408) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Shivansh Singh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shivanshsingh3951@gmail.com) 
 
