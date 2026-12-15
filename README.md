@@ -4,7 +4,7 @@ A passionate Engineer in Progress from India
 Email Me 👉 ✉️ shivanshsingh@gmail.com For Collaboration/Project or Anything Else. 😊😊
 
 🔭 I’m currently working on: UNIVERSAL AI MEMORY
-🌱 I’m currently learning: MySQL
+🌱 I’m currently learning: SpringBoot
 👯 I’m looking to collaborate on Future projects
 💬 Ask me about: Collaboration,
 📫 How to reach me: shivanshsingh@gmail.com
